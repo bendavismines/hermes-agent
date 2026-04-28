@@ -1,0 +1,39 @@
+# Hermes Agent configuration
+# Reference copy — symlink or copy to ~/.hermes/config.yaml
+#
+# After first run of `hermes setup`, merge these settings into the generated config.
+
+# LLM backend
+model: claude-sonnet-4-6   # switch to claude-opus-4-7 for heavier tasks
+
+# Memory — Honcho self-hosted
+memory:
+  provider: honcho
+  recallMode: hybrid          # auto-inject context + tool access
+  writeFrequency: async
+  dialecticReasoningLevel: medium
+  sessionStrategy: per-session
+  contextCadence: 1
+  dialecticCadence: 2
+  dialecticDepth: 1
+
+# Code execution
+terminal:
+  backend: local
+  timeout: 300
+
+# Web search / browsing
+web:
+  backend: tavily             # auto-detects from TAVILY_API_KEY in env
+
+# Discord gateway
+discord:
+  require_mention: true       # bot only responds when @mentioned or DM'd
+  auto_thread: true           # each conversation gets its own thread
+  reactions: true             # thumbs up/down reaction feedback
+  free_response_channels: "" # comma-separated channel IDs where mention isn't required
+  allow_mentions:
+    everyone: false
+    roles: false
+    users: true
+    replied_user: true

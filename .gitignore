@@ -1,0 +1,13 @@
+.env
+*.env.local
+
+# Docker volumes (if bind-mounted locally)
+data/
+pgdata/
+redis-data/
+
+# Hermes local state (if symlinked here)
+.hermes/
+
+# macOS
+.DS_Store
