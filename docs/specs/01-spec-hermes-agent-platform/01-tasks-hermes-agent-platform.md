@@ -145,7 +145,7 @@
 
 ---
 
-### [ ] 4.0 Register Discord Bot and Start Gateway
+### [~] 4.0 Register Discord Bot and Start Gateway
 
 #### 4.0 Proof Artifact(s)
 
@@ -155,35 +155,35 @@
 
 #### 4.0 Tasks
 
-- [ ] 4.1 Go to discord.com/developers/applications → **New Application** → give it a name (e.g., `hermes`).
-- [ ] 4.2 Navigate to **Bot** → **Add Bot** (or "Reset Token") → copy the bot token immediately. This is shown only once.
-- [ ] 4.3 On the same Bot page, scroll to **Privileged Gateway Intents** and enable:
+- [x] 4.1 Go to discord.com/developers/applications → **New Application** → give it a name (e.g., `hermes`).
+- [x] 4.2 Navigate to **Bot** → **Add Bot** (or "Reset Token") → copy the bot token immediately. This is shown only once.
+- [x] 4.3 On the same Bot page, scroll to **Privileged Gateway Intents** and enable:
   - **Message Content Intent**
   - **Server Members Intent**
-- [ ] 4.4 Navigate to **OAuth2 → URL Generator**:
+- [x] 4.4 Navigate to **OAuth2 → URL Generator**:
   - Scopes: `bot`
   - Bot permissions: Send Messages, Read Message History, Attach Files, Use Slash Commands
   - Copy the generated URL and open it in a browser to invite the bot to your server.
-- [ ] 4.5 In Discord, enable Developer Mode: Settings → Advanced → Developer Mode ON.
+- [x] 4.5 In Discord, enable Developer Mode: Settings → Advanced → Developer Mode ON.
   - Right-click your username → **Copy User ID** — this is your `DISCORD_ALLOWED_USERS` value.
   - Right-click the target channel → **Copy Channel ID** — this is your `DISCORD_HOME_CHANNEL` value.
-- [ ] 4.6 Add the Discord credentials to **both** `.env` (project file) and `~/.hermes/.env`:
+- [x] 4.6 Add the Discord credentials to **both** `.env` (project file) and `~/.hermes/.env`:
   ```
   DISCORD_BOT_TOKEN=<bot token from step 4.2>
   DISCORD_ALLOWED_USERS=<your user ID from step 4.5>
   DISCORD_HOME_CHANNEL=<channel ID from step 4.5>
   ```
-- [ ] 4.7 Run the Hermes Discord gateway setup wizard:
+- [x] 4.7 Run the Hermes Discord gateway setup wizard:
   ```bash
   hermes gateway setup
   ```
   Select Discord when prompted and enter the bot token if asked interactively.
-- [ ] 4.8 Install the gateway as a persistent background service:
+- [x] 4.8 Install the gateway as a persistent background service:
   ```bash
   hermes gateway install
   hermes gateway start
   ```
-- [ ] 4.9 Verify the gateway is running:
+- [x] 4.9 Verify the gateway is running:
   ```bash
   hermes gateway status
   ```
