@@ -192,7 +192,7 @@
 
 ---
 
-### [~] 5.0 Verify All Features End-to-End via Discord
+### [x] 5.0 Verify All Features End-to-End via Discord
 
 #### 5.0 Proof Artifact(s)
 
@@ -203,15 +203,15 @@
 
 #### 5.0 Tasks
 
-- [ ] 5.1 Test web search via Discord: @mention the bot and ask "What is today's top tech news headline?" Confirm the response includes a headline and a source.
-- [ ] 5.2 Test code execution via Discord: @mention the bot and ask it to run `python3 -c 'print(2**10)'`. Confirm the response contains `1024`.
-- [ ] 5.3 Test scheduling via Discord: @mention the bot and say "Remind me in 1 minute to check the docker stack." Confirm the bot acknowledges the task, then posts an unprompted reminder ~60 seconds later.
-- [ ] 5.4 Test cross-session memory via Discord:
+- [x] 5.1 Test web search via Discord: @mention the bot and ask "What is today's top tech news headline?" Confirm the response includes a headline and a source.
+- [x] 5.2 Test code execution via Discord: @mention the bot and ask it to run `python3 -c 'print(2**10)'`. Confirm the response contains `1024`.
+- [x] 5.3 Test scheduling via Discord: @mention the bot and say "Remind me in 1 minute to check the docker stack." Confirm the bot acknowledges the task, then posts an unprompted reminder ~60 seconds later.
+- [x] 5.4 Test cross-session memory via Discord:
   - In a Discord thread, tell the bot "My favourite model is claude-opus-4-7."
   - Use `/new` to start a fresh conversation thread.
   - Ask "What is my favourite model?" Confirm the response is `claude-opus-4-7`.
-- [ ] 5.5 Test access control: from a second Discord account (or ask someone) @mention the bot. Confirm it does not respond to users outside `DISCORD_ALLOWED_USERS`.
-- [ ] 5.6 Run a full stack restart and re-verify:
+- [x] 5.5 Test access control: from a second Discord account (or ask someone) @mention the bot. Confirm it does not respond to users outside `DISCORD_ALLOWED_USERS`.
+- [x] 5.6 Run a full stack restart and re-verify:
   ```bash
   docker compose down && docker compose up -d
   hermes gateway stop && hermes gateway start
