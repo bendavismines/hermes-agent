@@ -50,7 +50,7 @@
 
 ---
 
-### [ ] 2.0 Deploy Honcho Memory Stack
+### [x] 2.0 Deploy Honcho Memory Stack
 
 #### 2.0 Proof Artifact(s)
 
@@ -60,23 +60,23 @@
 
 #### 2.0 Tasks
 
-- [ ] 2.1 Verify Docker Desktop is installed and the Docker daemon is running: `docker info` should return engine details without error.
-- [ ] 2.2 From the project root, start the stack and build Honcho from source:
+- [x] 2.1 Verify Docker Desktop is installed and the Docker daemon is running: `docker info` should return engine details without error.
+- [x] 2.2 From the project root, start the stack and build Honcho from source:
   ```bash
   docker compose up -d --build
   ```
   The first build takes 3–5 minutes; subsequent starts are fast.
-- [ ] 2.3 Wait for all services to reach healthy status. Poll with:
+- [x] 2.3 Wait for all services to reach healthy status. Poll with:
   ```bash
   docker compose ps
   ```
   All four rows (`api`, `deriver`, `database`, `redis`) must show `Up (healthy)` before continuing.
-- [ ] 2.4 Run the health check against the Honcho API:
+- [x] 2.4 Run the health check against the Honcho API:
   ```bash
   curl -s http://localhost:8000/health
   ```
   Confirm the response includes a healthy/ok status field.
-- [ ] 2.5 Test volume persistence: stop the stack, restart it, and re-run the health check:
+- [x] 2.5 Test volume persistence: stop the stack, restart it, and re-run the health check:
   ```bash
   docker compose down
   docker compose up -d
