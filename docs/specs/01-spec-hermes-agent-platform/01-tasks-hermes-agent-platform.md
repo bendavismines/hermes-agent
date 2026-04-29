@@ -145,7 +145,7 @@
 
 ---
 
-### [~] 4.0 Register Discord Bot and Start Gateway
+### [x] 4.0 Register Discord Bot and Start Gateway
 
 #### 4.0 Proof Artifact(s)
 
@@ -188,11 +188,11 @@
   hermes gateway status
   ```
   Confirm Discord gateway shows as running.
-- [ ] 4.10 In Discord, @mention the bot with "hello". Confirm the bot responds in a new thread within ~10 seconds.
+- [x] 4.10 In Discord, @mention the bot with "hello". Confirm the bot responds in a new thread within ~10 seconds.
 
 ---
 
-### [ ] 5.0 Verify All Features End-to-End via Discord
+### [~] 5.0 Verify All Features End-to-End via Discord
 
 #### 5.0 Proof Artifact(s)
 
