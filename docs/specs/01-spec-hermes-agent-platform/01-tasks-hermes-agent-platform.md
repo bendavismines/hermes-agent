@@ -86,7 +86,7 @@
 
 ---
 
-### [ ] 3.0 Install and Configure Hermes Agent
+### [x] 3.0 Install and Configure Hermes Agent
 
 #### 3.0 Proof Artifact(s)
 
@@ -98,50 +98,50 @@
 
 #### 3.0 Tasks
 
-- [ ] 3.1 Install Hermes Agent via the official install script:
+- [x] 3.1 Install Hermes Agent via the official install script:
   ```bash
   curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash
   ```
   Follow any prompts. Confirm install completed with `hermes --version`.
-- [ ] 3.2 Run the interactive first-run wizard:
+- [x] 3.2 Run the interactive first-run wizard:
   ```bash
   hermes setup
   ```
   When prompted for LLM provider, select **Anthropic** and enter your `ANTHROPIC_API_KEY`. This generates `~/.hermes/config.yaml` and `~/.hermes/.env`.
-- [ ] 3.3 Merge the repo's `hermes-config.yaml` settings into `~/.hermes/config.yaml`. Open both files side-by-side and copy the following top-level keys into the generated config (add or override; do not remove existing keys):
+- [x] 3.3 Merge the repo's `hermes-config.yaml` settings into `~/.hermes/config.yaml`. Open both files side-by-side and copy the following top-level keys into the generated config (add or override; do not remove existing keys):
   - `model`
   - `memory` (entire block)
   - `terminal` (entire block)
   - `web` (entire block)
   - `discord` (entire block)
-- [ ] 3.4 Add the following to `~/.hermes/.env` (the Hermes-specific secrets file, not the project `.env`):
+- [x] 3.4 Add the following to `~/.hermes/.env` (the Hermes-specific secrets file, not the project `.env`):
   ```
   ANTHROPIC_API_KEY=<your key>
   HONCHO_BASE_URL=http://localhost:8000
   TAVILY_API_KEY=<your key>
   ```
   Leave `DISCORD_*` entries out for now — they are added in Task 4.0.
-- [ ] 3.5 Point Hermes at the local Honcho instance:
+- [x] 3.5 Point Hermes at the local Honcho instance:
   ```bash
   hermes memory setup
   ```
   Select `honcho` from the provider list and enter `http://localhost:8000` as the endpoint.
-- [ ] 3.6 Verify the memory connection:
+- [x] 3.6 Verify the memory connection:
   ```bash
   hermes memory status
   ```
   Output must show provider `honcho` and URL `http://localhost:8000`.
-- [ ] 3.7 Open a CLI chat session and confirm a basic response:
+- [x] 3.7 Open a CLI chat session and confirm a basic response:
   ```bash
   hermes chat
   ```
   Type a simple question (e.g., "what is 2+2?"). Confirm a coherent response is returned.
-- [ ] 3.8 Test cross-session memory:
+- [x] 3.8 Test cross-session memory:
   - In session 1: say "My project folder is called hermes-agent." Then exit (`/exit` or Ctrl+C).
   - In session 2: ask "What is my project folder called?"
   - Confirm the agent responds with `hermes-agent` without being told again.
-- [ ] 3.9 Test local code execution: ask the agent to run `echo hello`. Confirm `hello` appears in the response.
-- [ ] 3.10 Test web search: ask the agent to find the current version of Python. Confirm the response cites a source.
+- [x] 3.9 Test local code execution: ask the agent to run `echo hello`. Confirm `hello` appears in the response.
+- [x] 3.10 Test web search: ask the agent to find the current version of Python. Confirm the response cites a source.
 
 ---
 
